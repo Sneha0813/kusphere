@@ -1,0 +1,46 @@
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+.env.*
+!.env.example
+
+# Local tooling
+.agent/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+mobile/build/
+build/
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+*.g.dart
+*.freezed.dart
+
+# Android / Gradle
+mobile/android/.gradle/
+mobile/android/captures/
+mobile/android/gradlew
+mobile/android/gradlew.bat
+mobile/android/local.properties
+*.apk
+*.aab
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
