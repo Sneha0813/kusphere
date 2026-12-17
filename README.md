@@ -8,27 +8,11 @@
 
 ```text
 kusphere/
-├── docs/                      # Proposal PDFs, DOCX, diagrams, and SRS
-├── pictures/                  # Reference screenshots & campus assets
-├── backend/                   # Python FastAPI + PostgreSQL server
+├── backend/                   # Python FastAPI + SQLAlchemy server
 ├── mobile/                    # Flutter Android application
-├── .gitignore                 # Ignores .env, venv/, build/, .dart_tool/
-├── PROJECT_OVERVIEW.md        # Master project blueprint & schema
-└── README.md                  # Team setup & workflow guide
+├── .gitignore
+└── README.md
 ```
-
----
-
-## Git & Team Workflow
-
-1. **Never push directly to `main`.**
-2. **Branch per feature:**
-   ```bash
-   git checkout dev
-   git pull origin dev
-   git checkout -b feature/<name>-<module>
-   ```
-3. **Merge into `dev`** via Pull Requests after testing.
 
 ---
 

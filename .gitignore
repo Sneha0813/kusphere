@@ -13,8 +13,11 @@ __pycache__/
 .env.*
 !.env.example
 
-# Local tooling
+# Local tooling & non-code assets
 .agent/
+docs/
+pictures/
+PROJECT_OVERVIEW.md
 
 # Flutter / Dart
 .dart_tool/
